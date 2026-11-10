@@ -1,5 +1,7 @@
 # dlss5-neural-amd
 
+hi
+
 **THIS IS A PROOF-OF-CONCEPT, NOT EVEN CLOSE TO FINAL VERSION, FORK IT, SHARE IT, LETS GROW TOGETHER**
 
 ReShade add-on that runs the DLSS-NR network on AMD cards.
